@@ -3,6 +3,10 @@
 ## Business Problem
 Analyze transactional e-commerce data to evaluate Month-over-Month (MoM) revenue growth, rank top-performing product categories, and identify regional markets with the highest customer retention and Lifetime Value (LTV).
 
+## Database Schema
+Relational star/transactional schema connecting `customers`, `orders`, and `order_items` via foreign key constraints:
+![Database Schema](schema_eer.png)
+
 ## SQL Techniques Used
 * **Common Table Expressions (CTEs):** Modularized multi-step aggregations for monthly sales and customer order histories.
 * **Window Functions:** Applied `LAG()` to compute MoM revenue growth percentages and `DENSE_RANK()` to rank product categories without rank gaps.
